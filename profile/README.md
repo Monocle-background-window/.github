@@ -1,7 +1,7 @@
 #  Monocle Focus Management Hub
 
 <div align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Dwm-shot.png/1280px-Dwm-shot.png" alt="Monocle Logo"/>
+  <img src="[https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Dwm-shot.png/1280px-Dwm-shot.png](https://www.iphones.ru/wp-content/uploads/2019/02/maos-homkit-app.jpg)" alt="Monocle Logo"/>
 </div>
 
 **Optimize your focus pipeline with expert resources for Monocle background window dimming focus.**
